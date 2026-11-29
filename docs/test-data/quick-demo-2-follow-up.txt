@@ -1,0 +1,10 @@
+Lena Park: Quick check-in on the app launch. Omar, how is the sign-up screen?
+Omar Haddad: The sign-up screen is done. I finished it yesterday and it's in the test build.
+Lena Park: Great. Mia, the app store description?
+Mia Torres: I'm blocked on the description. I still need the final screenshots from Omar.
+Omar Haddad: Sorry, I'll send you the screenshots today.
+Mia Torres: Then I need until Monday for the description.
+Lena Park: About paid plans, the payment provider says approval takes two more weeks. So we've decided to launch free only and add paid plans next month. Everyone agree?
+Omar Haddad: Agreed.
+Mia Torres: Agreed.
+Lena Park: Thanks, everyone.

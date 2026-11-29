@@ -1,0 +1,15 @@
+Lena Park: Thanks for joining. Today we need to plan the launch of the new mobile app.
+Omar Haddad: The app is almost ready. The last big piece is the sign-up screen.
+Lena Park: Should we launch on Android only first, or on Android and iPhone together?
+Mia Torres: Android first is safer. The iPhone review can take a week.
+Omar Haddad: Agreed, Android first.
+Lena Park: Then it's decided. We launch on Android first and add iPhone later. Everyone okay?
+Mia Torres: Yes, agreed.
+Lena Park: Great. Omar, can you finish the sign-up screen?
+Omar Haddad: Yes, I'll finish the sign-up screen by Friday.
+Mia Torres: I'll write the app store description by Wednesday.
+Lena Park: And I'll book the launch announcement with the blog team tomorrow.
+Omar Haddad: One risk. The payment provider still hasn't approved our account, and we can't launch paid plans without it.
+Lena Park: Good point. Do we launch with paid plans, or free only at first?
+Mia Torres: I'm not sure yet. Let's check how long the approval takes.
+Lena Park: Okay, that stays open for now. Thanks, everyone.
